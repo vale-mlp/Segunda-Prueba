@@ -1,0 +1,41 @@
+:root{
+	--menu-hover:#cd9b33;
+	--color-general:#666;
+	--color-titulos:#000;
+}
+
+body{
+	font-size: 14px;
+	font-family: "Kaushan Script", "Lora";
+}
+header{
+	background-color: #fff;
+	padding: 5px 0;
+	box-shadow: 0px 0px 5px 10px #f2f2f2;
+}
+footer, #copyright{
+	background-color: #000;
+	color: #fff;
+	padding: 20px 0;
+	text-align: center;
+}
+
+hero-slides{
+	padding: 15px;
+}
+
+p {
+	color: #666;
+	
+}
+
+h2 {
+	color: #000;
+	font-family: "Kaushan Script";
+	
+}
+
+frase {
+	padding: 15px;
+	
+}
